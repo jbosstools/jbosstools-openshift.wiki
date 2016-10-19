@@ -1,6 +1,7 @@
 # Pull Request Checklist
 
 ## General
+* Is this a blocking issue or new feature? If yes, QE needs to +1 this PR
 * Are Copyright headers in place?
 * Is formatting (indentation etc.) matching to the rest of the code?
 
