@@ -7,7 +7,7 @@
 ## Code
 * Are method-/class-/variable-names meaningful?
 * Are methods concise, not too long?
-* Are catch blocks catching catching precise Exceptions only (no catch all)?
+* Are catch blocks catching precise Exceptions only (no catch all)?
 * Is there commented code?
 
 ## Testing
@@ -16,7 +16,4 @@
 
 ## Function
 * Does it work?
-* Is maven build passing without errors and failures?
-* Did you test the non-happy path?
-* Does it work with rest of the tooling
-* Have I tried border values, border cases?
+* Is maven build passing?
