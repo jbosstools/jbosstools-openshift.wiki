@@ -1,0 +1,1 @@
+Some time ago @robstryker created API for handling server types that need to delegate their behavior based on settings on a server
