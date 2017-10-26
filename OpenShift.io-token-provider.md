@@ -11,7 +11,7 @@ As there is currently support for a single account, if you want to switch to ano
 # Use
 
 ## Loose coupling
-In this mode, you don't need extra import or dependencies in our code but you just need to retrieve the òrg.jboss.tools.openshift.io.core.tokenprovider' extension point and cast it to `java.util.function.Function<IResource, String>` [Javadoc](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html)
+In this mode, you don't need extra import or dependencies in our code but you just need to retrieve the `org.jboss.tools.openshift.io.core.tokenprovider` extension point and cast it to `java.util.function.Function<IResource, String>` [Javadoc](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html)
 
 An example code how to the retrieve the extension point is given here:
 
