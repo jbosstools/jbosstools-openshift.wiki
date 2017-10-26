@@ -34,8 +34,8 @@ then on the returned object, call the apply function to get a token:
 Please note that the parameter of the Function object is here for context passing but is currently not used so passing `null` is fine.
 
 ## Strong coupling
-The main difference is that the type of the extension point is not a generic Function object but rather a `òrg.jboss.tools.openshift.io.core.TokenProvider` instance. The main difference is that you can now call the `getToken` method instead of the Function `apply` method:
+The main difference is that the type of the extension point is not a generic Function object but rather a `org.jboss.tools.openshift.io.core.TokenProvider` instance. The main difference is that you can now call the `getToken` method instead of the Function `apply` method:
 
 	String token = provider.getToken(null);
 
-In order to use the `òrg.jboss.tools.openshift.io.core.TokenProvider`, your bundle must import the `òrg.jboss.tools.openshift.io.core` package or have a dependency on the`òrg.jboss.tools.openshift.io.core` bundle.
+In order to use the `org.jboss.tools.openshift.io.core.TokenProvider`, your bundle must import the `org.jboss.tools.openshift.io.core` package or have a dependency on the`org.jboss.tools.openshift.io.core` bundle.
