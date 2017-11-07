@@ -4,7 +4,7 @@ Some time ago [@robstryker](https://github.com/robstryker) created API for handl
 
 Shortly, two extension point were created: `org.jboss.ide.eclipse.as.wtp.core.serverSubsystem` and `org.jboss.ide.eclipse.as.wtp.core.serverProfile`. The first one has 2 main elements: `subsystem` and `subsystemMapping`. `subsystem` has fields:
 * `system` which represents the operations that can be done to the server, for example  _launch_, _publish_, _shutdown_
-* `class` - the class which represents some implementation of of the `system`
+* `class` - the class which represents some implementation of the `system`
 
 Every `subsystem` needs to be assigned to the server type. `subsystemMapping` is used for this and has
 * `mappedId` - the id of the subsystem
